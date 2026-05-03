@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gemini Screen Images"
+  short_description: "Generate Gemini prompts for app screens"
+  default_prompt: "Use $gemini-screen-image-generator to create consistent Gemini image prompts for every product screen from the design spec."

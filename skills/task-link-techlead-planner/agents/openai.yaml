@@ -1,0 +1,4 @@
+interface:
+  display_name: "Task Link Planner"
+  short_description: "Plan linked tasks by tech owner"
+  default_prompt: "Use $task-link-techlead-planner with this project file path to create solutions.md and labeled Database, Backend, and Frontend task files."

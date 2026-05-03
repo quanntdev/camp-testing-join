@@ -1,0 +1,15 @@
+{
+  "name": "mini-campaign-manager",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:backend": "yarn workspace backend dev",
+    "dev:frontend": "yarn workspace frontend dev",
+    "test": "yarn workspace backend test"
+  },
+  "devDependencies": {
+    "playwright": "^1.59.1"
+  }
+}
